@@ -1,0 +1,32 @@
+# FastAPI and server
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+
+# LlamaIndex core and integrations
+llama-index==0.12.0
+llama-index-llms-openai==0.3.0
+llama-index-embeddings-openai==0.3.0
+llama-index-vector-stores-pinecone==0.4.0
+
+# Vector databases
+pinecone==5.4.0
+
+# Document processing with IBM Docling
+docling==2.12.1
+# Keep PyMuPDF as fallback
+pymupdf==1.24.12
+
+# Configuration and utilities
+python-dotenv==1.0.1
+pydantic==2.9.2
+pydantic-settings==2.6.0
+aiofiles==24.1.0
+httpx==0.27.0
+
+# Optional: Alternative vector stores
+# llama-index-vector-stores-chroma==0.3.0
+# chromadb==0.5.23
+
+# Re-ranking (recommended for better results)
+sentence-transformers==3.0.1
